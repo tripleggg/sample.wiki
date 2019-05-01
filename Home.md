@@ -2,4 +2,4 @@
 
 Something cool is about to happen.
 
-[Page 2](Page 2.md)
+[Page 2](Page_2.md)
